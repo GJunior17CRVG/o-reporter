@@ -17,7 +17,7 @@ Desenvolvido com **HTML, CSS e JavaScript**, focado em design limpo, responsivid
 - **GitHub Pages** (hospedagem)
 
 ## 🌐 Demonstração
-🔗 [Acesse o site aqui](https://github.com/GJunior17CRVG.io/portal-o-reporter/)
+🔗 [Acesse o site aqui](https://o-reporter.vercel.app/#)
 
 ## 👨‍💻 Autor
 Desenvolvido por [Gildásio Junior](https://www.linkedin.com/in/gild%C3%A1sio-lima-b4880b198/)
